@@ -3,6 +3,6 @@
 50156262 # พอร์ตของอ้น (EA Orvex OB)
 257612798 # พอร์ตของปุ๋ย (EA Surefire Gold)
 160206215 # พอร์ตของบาส (EA Surefire Gold)
-452009921 # พอร์ตโอม (EA Surefire Gold)
+443082040 # พอร์ตโอม (EA Surefire Gold)
 11338244 # พอร์ตโอม (EA Thanoss V2)
 722466 พอร์ตโอม (EA Micro)
